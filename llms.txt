@@ -199,6 +199,7 @@ Sprig functions used most often from this tool:
 
 - [README](README.md): CLI, config fields, and template overview
 - [Install](INSTALL.md): binary install methods
+- [FAQ](FAQ.md): wire a `kubectl` Secret list or Keycloak client secrets (`kcadm.sh` or `curl`) into inputs, model templates, and output templates
 - [Example config](example/cooonfig.yaml): inputs, model order, and outputs
 - [Example application input](example/application.yaml): YAML mapping named `app`
 - [Example environment input](example/environment.yaml): YAML mapping named `env`

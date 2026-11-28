@@ -92,6 +92,10 @@ source:
 
 Sprig's `fail`, `default`, and `nindent` work the same way as in any Sprig text template.
 
+## FAQ
+
+Pull Kubernetes Secrets or Keycloak client secrets into a model: fetch them with `kubectl`, `kcadm.sh`, or `curl`, then decode and place the fields in a model template. The steps and templates are in [FAQ.md](FAQ.md).
+
 ## Development
 
 ```bash
