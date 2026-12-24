@@ -15,7 +15,7 @@ Templates are Go `text/template` files with [Sprig](https://masterminds.github.i
 
 ## Install
 
-cooonfig is a single binary. Homebrew, Scoop, APT (Debian, Ubuntu, and Termux), RPM, GitHub release archives, and `go install` are in [INSTALL.md](INSTALL.md).
+cooonfig is a single binary. Homebrew, Scoop, Windows winget, APT (Debian, Ubuntu, and Termux), RPM, GitHub release archives, and `go install` are in [INSTALL.md](INSTALL.md).
 
 ## Usage
 
