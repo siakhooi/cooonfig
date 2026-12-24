@@ -11,8 +11,9 @@ cooonfig --config example/cooonfig.yaml --input-dir example --output-dir target
 | [Homebrew](#homebrew)             | macOS and Linux                                                     |
 | [Scoop](#scoop)                   | Windows (x86_64)                                                    |
 | [APT](#apt-debian-and-ubuntu)     | Debian and Ubuntu (amd64, arm64, i386)                              |
-| [APT](#apt-termux)                | Termux (aarch64)                                                    |
+| [Termux](#apt-termux)             | Termux (aarch64)                                                    |
 | [RPM](#rpm-yum-and-dnf)           | yum and dnf (x86_64, aarch64, i386)                                 |
+| [Winget](#windows-winget)         | Windows (x86_64)                                                    |
 | [GitHub release](#github-release) | Linux, macOS, Windows, and Android archives, plus `.deb` and `.rpm` |
 | [go install](#go-install)         | Any machine with the Go toolchain                                   |
 
@@ -92,6 +93,16 @@ As root:
 curl -L https://siakhooi.github.io/rpms/siakhooi-rpms.repo -o /etc/yum.repos.d/siakhooi-rpms.repo
 yum install cooonfig
 ```
+
+## Windows (winget)
+
+Install [Windows Package Manager (winget)](https://learn.microsoft.com/en-us/windows/package-manager/winget/) if it is not already available (it ships with recent Windows 10 and Windows 11 via App Installer). Then run:
+
+```powershell
+winget install -e --id SiakHooi.Cooonfig
+```
+
+Verify installation with `cooonfig --version`.
 
 ## GitHub release
 
